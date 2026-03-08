@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:example_biome1",
+	"minecraft:example_biome2"
+  ]
+}
